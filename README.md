@@ -1,6 +1,17 @@
-# TipAim · Next 36 landing page
+# TipAim · Can a student find a mentor without waiting for a slideshow?
 
-TipAim explored how international students could compare academic programs and find guidance about studying in Canada. The page presents the idea through rotating study topics, mentor profiles and a team introduction.
+**Next 36 · College planning concept**. A prospective international student may arrive with a question about a Canadian program. The landing page presents study topics, mentors and a team introduction.
+
+| Visitor | Interaction to try | What should stay available |
+| --- | --- | --- |
+| Exploring the site | Watch the three hero photos change. | A direct route to the mentors |
+| Using reduced motion | Reload with the preference enabled. | A static heading and the first photo |
+| Missing the typing plugin | Block the plugin and refresh. | The study topic in plain text |
+
+The mentor link is the most useful part of this test. A visitor with a clear goal should be able to skip the rotating introduction. The page is a concept demonstration, with no booking or search service.
+
+<details>
+<summary>View the original landing page and inspect its fallbacks</summary>
 
 ## Walk through the prototype
 
@@ -19,3 +30,5 @@ Open [localhost:8000](http://localhost:8000). Select **Meet the mentors** to jum
 - [The assets folder](assets/) contains the theme scripts, styles and image files. Some plugins still load from an external CDN.
 
 To check the fallback, block the typed-text plugin and reload. The heading should still mention studying in Canada. The contact area includes sample content and a historical form. Avoid submitting personal information. See the [license](LICENSE) for the repository terms.
+
+</details>
